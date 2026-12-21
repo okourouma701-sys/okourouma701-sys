@@ -11,7 +11,7 @@ J'automatise les tâches répétitives des artisans, TPE et e-commerçants.
 
 ## Agent skills
 
-- [french-ecommerce-skills](https://github.com/okourouma701-sys/french-ecommerce-skills): 5 free skills + 4 premium skills for selling and freelancing in France
+- [french-ecommerce-skills](https://github.com/okourouma701-sys/french-ecommerce-skills): 5 free skills + 5 premium skills for selling and freelancing in France
 - All my skills on [Agensi](https://www.agensi.io/r/OUSMANEKOUROUMA?to=/creators/ousmane-kourouma&utm_source=github)
 
 ## Python projects
